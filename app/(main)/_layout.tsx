@@ -1,0 +1,16 @@
+import { Stack } from "expo-router";
+import React from "react";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
+
+export default function MainLayout() {
+  return (
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <Stack screenOptions={{ headerShown: false }}>
+        <Stack.Screen name="home" />
+        <Stack.Screen name="pantry" />
+        <Stack.Screen name="add" />
+        {/* Add any other (main) screens here */}
+      </Stack>
+    </GestureHandlerRootView>
+  );
+}
